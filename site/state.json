@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T13:40:05Z",
+  "generatedAt": "2026-12-08T14:34:30Z",
   "targets": {
     "nixos-unstable": {
       "meta": {
@@ -11,26 +11,36 @@
         "repositoryUrl": "https://github.com/NixOS/nixpkgs",
         "branch": "nixos-unstable"
       },
-      "generatedAt": "2026-12-07T13:39:58Z",
-      "lastAttemptAt": "2026-12-07T13:39:58Z",
+      "generatedAt": "2026-12-08T14:34:23Z",
+      "lastAttemptAt": "2026-12-08T14:34:23Z",
       "rows": [
+        {
+          "eval": 1832499,
+          "rev": "9b932d9f4180e7c95c2d29cc7ec93bd7bc69bd8f",
+          "timestamp": "2026-12-08T01:46:56Z",
+          "succeeded": 154131,
+          "failed": 3277,
+          "queued": 2922,
+          "delta": null,
+          "status": "Eval Errors"
+        },
         {
           "eval": 1832433,
           "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
           "timestamp": "2026-12-06T07:55:16Z",
-          "succeeded": 156665,
-          "failed": 3007,
-          "queued": 524,
-          "delta": "+236",
+          "succeeded": 156960,
+          "failed": 2979,
+          "queued": 257,
+          "delta": "+469",
           "status": "Eval Errors"
         },
         {
           "eval": 1832347,
           "rev": "45f49609d01d61c00baa944df1f6d6521636a2a4",
           "timestamp": "2026-12-04T14:20:41Z",
-          "succeeded": 156429,
-          "failed": 3753,
-          "queued": 56,
+          "succeeded": 156491,
+          "failed": 3698,
+          "queued": 49,
           "delta": null,
           "status": "Eval Errors"
         },
@@ -303,16 +313,6 @@
           "queued": 0,
           "delta": "+140",
           "status": "Eval Errors"
-        },
-        {
-          "eval": 1830749,
-          "rev": "31ecbaca1bdefa45dffc409f0250bd8039ea0010",
-          "timestamp": "2026-10-27T15:07:57Z",
-          "succeeded": 153368,
-          "failed": 3878,
-          "queued": 0,
-          "delta": "+123",
-          "status": "Eval Errors"
         }
       ]
     },
@@ -325,16 +325,46 @@
         "repositoryUrl": "https://github.com/NixOS/nixpkgs",
         "branch": "nixpkgs-unstable"
       },
-      "generatedAt": "2026-12-07T13:40:05Z",
-      "lastAttemptAt": "2026-12-07T13:40:05Z",
+      "generatedAt": "2026-12-08T14:34:30Z",
+      "lastAttemptAt": "2026-12-08T14:34:30Z",
       "rows": [
+        {
+          "eval": 1832520,
+          "rev": "9215894a320ddc5c43b6bae70a5aee66b7fe061a",
+          "timestamp": "2026-12-08T14:27:46Z",
+          "succeeded": 210697,
+          "failed": 4332,
+          "queued": 4764,
+          "delta": null,
+          "status": "Eval Errors"
+        },
+        {
+          "eval": 1832504,
+          "rev": "2abeb8c5476ea35bdc51840b6567ca0ecb814230",
+          "timestamp": "2026-12-08T05:58:29Z",
+          "succeeded": 212048,
+          "failed": 4715,
+          "queued": 3017,
+          "delta": null,
+          "status": "Eval Errors"
+        },
+        {
+          "eval": 1832489,
+          "rev": "0ef020d448f11f7056fcb30f9682b5048acecd89",
+          "timestamp": "2026-12-07T21:27:43Z",
+          "succeeded": 215038,
+          "failed": 4332,
+          "queued": 350,
+          "delta": null,
+          "status": "Eval Errors"
+        },
         {
           "eval": 1832479,
           "rev": "30f6a86ee02f1c2ed24823738c3d9e2921c28811",
           "timestamp": "2026-12-07T12:54:44Z",
-          "succeeded": 213739,
-          "failed": 4145,
-          "queued": 1915,
+          "succeeded": 215174,
+          "failed": 4304,
+          "queued": 321,
           "delta": null,
           "status": "Eval Errors"
         },
@@ -342,9 +372,9 @@
           "eval": 1832466,
           "rev": "34763e8e75da7aac47f1a86b738d7c8bb78e4e90",
           "timestamp": "2026-12-07T04:21:10Z",
-          "succeeded": 214921,
-          "failed": 4199,
-          "queued": 672,
+          "succeeded": 215177,
+          "failed": 4296,
+          "queued": 319,
           "delta": null,
           "status": "Eval Errors"
         },
@@ -352,9 +382,9 @@
           "eval": 1832449,
           "rev": "5ac553a6686db26c1b8e901bed47565edf369d5a",
           "timestamp": "2026-12-06T19:29:36Z",
-          "succeeded": 215111,
-          "failed": 4237,
-          "queued": 449,
+          "succeeded": 215257,
+          "failed": 4334,
+          "queued": 206,
           "delta": "+88",
           "status": "Eval Errors"
         },
@@ -362,9 +392,9 @@
           "eval": 1832439,
           "rev": "8407ed5c6eb456f9726b5277d15ce27372f4c53f",
           "timestamp": "2026-12-06T10:30:59Z",
-          "succeeded": 215023,
-          "failed": 4206,
-          "queued": 424,
+          "succeeded": 215169,
+          "failed": 4303,
+          "queued": 181,
           "delta": null,
           "status": "Eval Errors"
         },
@@ -372,9 +402,9 @@
           "eval": 1832424,
           "rev": "adfd626499ccb412cb614e41e9cfbfb2a3e57d55",
           "timestamp": "2026-12-06T01:59:36Z",
-          "succeeded": 215257,
+          "succeeded": 215269,
           "failed": 4316,
-          "queued": 77,
+          "queued": 65,
           "delta": "+53",
           "status": "Eval Errors"
         },
@@ -382,19 +412,19 @@
           "eval": 1832410,
           "rev": "19b4e4f3c6381274ceee1201fa11bf65e0e5c5d1",
           "timestamp": "2026-12-05T17:32:00Z",
-          "succeeded": 215204,
+          "succeeded": 215216,
           "failed": 4355,
-          "queued": 77,
-          "delta": "+83",
+          "queued": 65,
+          "delta": "+85",
           "status": "Eval Errors"
         },
         {
           "eval": 1832389,
           "rev": "81aaf405385a4a2b475fa9983647adf5e057f87b",
           "timestamp": "2026-12-05T08:54:14Z",
-          "succeeded": 215121,
+          "succeeded": 215131,
           "failed": 4510,
-          "queued": 59,
+          "queued": 49,
           "delta": "+43",
           "status": "Eval Errors"
         },
@@ -402,9 +432,9 @@
           "eval": 1832368,
           "rev": "e8059fe313e0f103472cc68c71cee1be10bcba3e",
           "timestamp": "2026-12-05T00:27:00Z",
-          "succeeded": 215078,
+          "succeeded": 215088,
           "failed": 4576,
-          "queued": 58,
+          "queued": 48,
           "delta": "+243",
           "status": "Eval Errors"
         },
@@ -412,9 +442,9 @@
           "eval": 1832354,
           "rev": "a3935caf53a5909cbac283d3adeb8e452dd7c5b6",
           "timestamp": "2026-12-04T15:51:12Z",
-          "succeeded": 214835,
+          "succeeded": 214845,
           "failed": 4805,
-          "queued": 55,
+          "queued": 45,
           "delta": null,
           "status": "Eval Errors"
         },
@@ -422,20 +452,20 @@
           "eval": 1832336,
           "rev": "f032e769377b7e44c37c5e32d4a2ef84006ce235",
           "timestamp": "2026-12-04T07:22:41Z",
-          "succeeded": 215102,
+          "succeeded": 215112,
           "failed": 4534,
-          "queued": 10,
-          "delta": null,
+          "queued": 0,
+          "delta": "-88",
           "status": "Eval Errors"
         },
         {
           "eval": 1832322,
           "rev": "82f2bb4e31c1d852371ff14a8169f40e785610b5",
           "timestamp": "2026-12-03T22:54:14Z",
-          "succeeded": 215191,
+          "succeeded": 215200,
           "failed": 4426,
-          "queued": 9,
-          "delta": "+17",
+          "queued": 0,
+          "delta": "+26",
           "status": "Eval Errors"
         },
         {
@@ -596,36 +626,6 @@
           "failed": 4277,
           "queued": 0,
           "delta": "+148",
-          "status": "Eval Errors"
-        },
-        {
-          "eval": 1832039,
-          "rev": "1b28390c75d9e526c6788080175890fb8d297ac6",
-          "timestamp": "2026-11-28T03:30:53Z",
-          "succeeded": 215044,
-          "failed": 4447,
-          "queued": 0,
-          "delta": "+87",
-          "status": "Eval Errors"
-        },
-        {
-          "eval": 1832024,
-          "rev": "e812f15554e1492c1fd26347802a19f85930f9c1",
-          "timestamp": "2026-11-27T19:20:42Z",
-          "succeeded": 214957,
-          "failed": 4506,
-          "queued": 0,
-          "delta": "+103",
-          "status": "Eval Errors"
-        },
-        {
-          "eval": 1832015,
-          "rev": "7387b85bd88ea125935fc231d98dbeec84ca33da",
-          "timestamp": "2026-11-27T10:00:49Z",
-          "succeeded": 214854,
-          "failed": 4558,
-          "queued": 0,
-          "delta": "+315",
           "status": "Eval Errors"
         }
       ]
