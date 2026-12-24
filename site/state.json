@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T10:16:12Z",
+  "generatedAt": "2026-12-24T10:32:49Z",
   "targets": {
     "nixos-unstable": {
       "meta": {
@@ -11,17 +11,17 @@
         "repositoryUrl": "https://github.com/NixOS/nixpkgs",
         "branch": "nixos-unstable"
       },
-      "generatedAt": "2026-12-23T10:16:02Z",
-      "lastAttemptAt": "2026-12-23T10:16:02Z",
+      "generatedAt": "2026-12-24T10:32:46Z",
+      "lastAttemptAt": "2026-12-24T10:32:46Z",
       "rows": [
         {
           "eval": 1833040,
           "rev": "efeb377579cc96b7d59aa55e433d4e99b1470a3a",
           "timestamp": "2026-12-18T08:47:50Z",
           "succeeded": 157798,
-          "failed": 2835,
-          "queued": 106,
-          "delta": null,
+          "failed": 2941,
+          "queued": 0,
+          "delta": "-161",
           "status": "Eval Errors"
         },
         {
@@ -325,67 +325,97 @@
         "repositoryUrl": "https://github.com/NixOS/nixpkgs",
         "branch": "nixpkgs-unstable"
       },
-      "generatedAt": "2026-12-23T10:16:12Z",
-      "lastAttemptAt": "2026-12-23T10:16:12Z",
+      "generatedAt": "2026-12-24T10:32:49Z",
+      "lastAttemptAt": "2026-12-24T10:32:49Z",
       "rows": [
+        {
+          "eval": 1833319,
+          "rev": "5abaec59e900f7da10294fb3c647a63c023d3c01",
+          "timestamp": "2026-12-24T05:10:21Z",
+          "succeeded": 194796,
+          "failed": 5724,
+          "queued": 5768,
+          "delta": null,
+          "status": "Eval Errors"
+        },
+        {
+          "eval": 1833309,
+          "rev": "a2bc81dfa2ad8a28beb277984ff7902f7d24755c",
+          "timestamp": "2026-12-24T00:07:22Z",
+          "succeeded": 212279,
+          "failed": 8610,
+          "queued": 0,
+          "delta": "-803",
+          "status": "Eval Errors"
+        },
+        {
+          "eval": 1833293,
+          "rev": "c39596e6b9f1d395cab6957d5870943dde3a9cf8",
+          "timestamp": "2026-12-23T16:01:06Z",
+          "succeeded": 213082,
+          "failed": 7795,
+          "queued": 0,
+          "delta": "-132",
+          "status": "Eval Errors"
+        },
         {
           "eval": 1833274,
           "rev": "7f824783373f81f0a805ec66e3bab371a589f991",
           "timestamp": "2026-12-23T07:55:02Z",
-          "succeeded": 211394,
-          "failed": 4085,
-          "queued": 5396,
-          "delta": null,
+          "succeeded": 213214,
+          "failed": 7661,
+          "queued": 0,
+          "delta": "-380",
           "status": "Eval Errors"
         },
         {
           "eval": 1833262,
           "rev": "b55e518f70c3c4b7d1055dfee756ebf963efffad",
           "timestamp": "2026-12-22T23:48:37Z",
-          "succeeded": 213139,
-          "failed": 4470,
-          "queued": 3271,
-          "delta": null,
+          "succeeded": 213594,
+          "failed": 7286,
+          "queued": 0,
+          "delta": "-180",
           "status": "Eval Errors"
         },
         {
           "eval": 1833244,
           "rev": "f61e4ee66145798c6b459785bcab92bef9e298b7",
           "timestamp": "2026-12-22T15:42:41Z",
-          "succeeded": 213319,
-          "failed": 4584,
-          "queued": 2964,
-          "delta": null,
+          "succeeded": 213774,
+          "failed": 7093,
+          "queued": 0,
+          "delta": "-261",
           "status": "Eval Errors"
         },
         {
           "eval": 1833231,
           "rev": "2d2d8558e125775a4859e3f4cd1a2d88d49bfdb5",
           "timestamp": "2026-12-22T07:37:05Z",
-          "succeeded": 213580,
-          "failed": 4610,
-          "queued": 2657,
-          "delta": null,
+          "succeeded": 214035,
+          "failed": 6812,
+          "queued": 0,
+          "delta": "-132",
           "status": "Eval Errors"
         },
         {
           "eval": 1833212,
           "rev": "8282eef7503538b98123cdb4ce8039e261d340c8",
           "timestamp": "2026-12-21T23:29:39Z",
-          "succeeded": 213712,
-          "failed": 4632,
-          "queued": 2496,
-          "delta": null,
+          "succeeded": 214167,
+          "failed": 6673,
+          "queued": 0,
+          "delta": "-96",
           "status": "Eval Errors"
         },
         {
           "eval": 1833194,
           "rev": "b7fab90695cb7ca742787284b05345c3d627b51e",
           "timestamp": "2026-12-21T15:13:10Z",
-          "succeeded": 213850,
-          "failed": 4894,
-          "queued": 2077,
-          "delta": null,
+          "succeeded": 214263,
+          "failed": 6558,
+          "queued": 0,
+          "delta": "+256",
           "status": "Eval Errors"
         },
         {
@@ -393,9 +423,9 @@
           "rev": "ff6e8e44fe8aeef391ffa99cb60140ebb52831d5",
           "timestamp": "2026-12-21T07:04:39Z",
           "succeeded": 214007,
-          "failed": 5029,
-          "queued": 1551,
-          "delta": null,
+          "failed": 6580,
+          "queued": 0,
+          "delta": "-110",
           "status": "Eval Errors"
         },
         {
@@ -403,9 +433,9 @@
           "rev": "a241395d20b869902adb95ff064a8eee46c83cea",
           "timestamp": "2026-12-20T22:58:43Z",
           "succeeded": 214117,
-          "failed": 5308,
-          "queued": 1152,
-          "delta": null,
+          "failed": 6460,
+          "queued": 0,
+          "delta": "-266",
           "status": "Eval Errors"
         },
         {
@@ -413,9 +443,9 @@
           "rev": "056ceb33a9ad6fb7918998ac14e77d3c6edd22f9",
           "timestamp": "2026-12-20T14:52:12Z",
           "succeeded": 214383,
-          "failed": 5366,
-          "queued": 784,
-          "delta": null,
+          "failed": 6150,
+          "queued": 0,
+          "delta": "-944",
           "status": "Eval Errors"
         },
         {
@@ -423,8 +453,8 @@
           "rev": "050a9de296905ac1df6394c31e94555e3ad050b0",
           "timestamp": "2026-12-20T06:45:25Z",
           "succeeded": 215327,
-          "failed": 4868,
-          "queued": 287,
+          "failed": 5155,
+          "queued": 0,
           "delta": "+25",
           "status": "Eval Errors"
         },
@@ -433,8 +463,8 @@
           "rev": "94abcd90f2138162ea70f959fcea13169cdfabc1",
           "timestamp": "2026-12-19T22:39:46Z",
           "succeeded": 215302,
-          "failed": 4898,
-          "queued": 286,
+          "failed": 5184,
+          "queued": 0,
           "delta": "+804",
           "status": "Eval Errors"
         },
@@ -443,9 +473,9 @@
           "rev": "5698161f932b4ca48e5e13d737befded12e5910a",
           "timestamp": "2026-12-19T14:32:37Z",
           "succeeded": 214498,
-          "failed": 5686,
-          "queued": 277,
-          "delta": null,
+          "failed": 5963,
+          "queued": 0,
+          "delta": "-1237",
           "status": "Eval Errors"
         },
         {
@@ -453,8 +483,8 @@
           "rev": "d3993734714f486ce9fdf3f3830d57cf0497f2fd",
           "timestamp": "2026-12-19T06:26:27Z",
           "succeeded": 215735,
-          "failed": 4695,
-          "queued": 25,
+          "failed": 4720,
+          "queued": 0,
           "delta": "+119",
           "status": "Eval Errors"
         },
@@ -463,9 +493,9 @@
           "rev": "68fb355947bf7576b3bb5c019478078dd90eef51",
           "timestamp": "2026-12-18T22:19:54Z",
           "succeeded": 215616,
-          "failed": 4788,
-          "queued": 21,
-          "delta": null,
+          "failed": 4809,
+          "queued": 0,
+          "delta": "-104",
           "status": "Eval Errors"
         },
         {
@@ -473,9 +503,9 @@
           "rev": "b833626a1dc949a992fcaa9524e9d566efed8365",
           "timestamp": "2026-12-18T14:10:06Z",
           "succeeded": 215720,
-          "failed": 4659,
-          "queued": 21,
-          "delta": null,
+          "failed": 4680,
+          "queued": 0,
+          "delta": "-212",
           "status": "Eval Errors"
         },
         {
@@ -483,8 +513,8 @@
           "rev": "ec6b91cd5417ea7f6b04db346c56fb096c761c46",
           "timestamp": "2026-12-18T06:00:41Z",
           "succeeded": 215932,
-          "failed": 4422,
-          "queued": 19,
+          "failed": 4441,
+          "queued": 0,
           "delta": "+28",
           "status": "Eval Errors"
         },
@@ -493,9 +523,9 @@
           "rev": "d1902e13fdb141e98181f6c361e7f193620777e9",
           "timestamp": "2026-12-17T21:13:57Z",
           "succeeded": 215904,
-          "failed": 4462,
-          "queued": 1,
-          "delta": null,
+          "failed": 4463,
+          "queued": 0,
+          "delta": "-315",
           "status": "Eval Errors"
         },
         {
@@ -596,36 +626,6 @@
           "failed": 3930,
           "queued": 0,
           "delta": "+97",
-          "status": "Eval Errors"
-        },
-        {
-          "eval": 1832826,
-          "rev": "72a34294124e3cd4456561593ca31c92dfe2faa2",
-          "timestamp": "2026-12-14T06:09:44Z",
-          "succeeded": 216236,
-          "failed": 4003,
-          "queued": 0,
-          "delta": "+340",
-          "status": "Eval Errors"
-        },
-        {
-          "eval": 1832816,
-          "rev": "7cb9eddca76ebe26cdc094c41c7bf86728abde83",
-          "timestamp": "2026-12-13T22:03:18Z",
-          "succeeded": 215896,
-          "failed": 4243,
-          "queued": 0,
-          "delta": "+28",
-          "status": "Eval Errors"
-        },
-        {
-          "eval": 1832788,
-          "rev": "6d9d05a1da0661e18d8a4b50aa83dc15b115a1b0",
-          "timestamp": "2026-12-13T13:56:53Z",
-          "succeeded": 215868,
-          "failed": 4277,
-          "queued": 0,
-          "delta": "+141",
           "status": "Eval Errors"
         }
       ]
